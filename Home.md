@@ -20,3 +20,7 @@ _Your comprehensive guide to Streambox—a versatile video-sharing platform._
 Streambox is a video-sharing platform designed to emulate the core functionalities of popular streaming services. Available as both a web application and an Android app, Streambox allows users to upload, view, and interact with video content seamlessly.
 
 Whether you're a content creator looking to share your videos or a viewer seeking new and engaging content, Streambox provides an intuitive and user-friendly experience across devices.
+
+---
+| [Home](Home) | [Next >](What-is-Streambox)
+---
