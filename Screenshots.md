@@ -42,18 +42,22 @@ This page showcases various screenshots of the Streambox project, highlighting k
 
 **Description:** The login screen on the Android app where users can enter their credentials.
 
+![login_android](https://github.com/user-attachments/assets/acf68805-c75f-4c64-b184-6c0627f7b068)
+
+### Signup (Account Creation) Screen
+
+**Description:** The account creation page where new users can register by entering their username, password, and email.
+
+![account_creation_android](https://github.com/user-attachments/assets/f11cc775-5d18-4f24-b845-b378f6ca4043)
+
 ### Video Upload Interface
 
 **Description:** The interface for uploading videos on the Android app, allowing users to select files and enter details.
 
+![upload_android](https://github.com/user-attachments/assets/2993365c-b10a-43a5-b3c2-5cf719228d76)
+
 ### Video Playback
 
 **Description:** The video playback screen on the Android app with playback controls and options.
-
-### Profile Page
-
-**Description:** The user's profile page showing uploaded videos, playlists, and account settings.
-
-### Dark Mode Feature
-
-**Description:** Streambox interface with Dark Mode enabled for a comfortable viewing experience in low-light environments.
+ 
+![video_options_android](https://github.com/user-attachments/assets/1b45c9af-c3ca-4147-8617-92df53ba9258)
