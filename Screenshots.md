@@ -18,6 +18,8 @@ This page showcases various screenshots of the Streambox project, highlighting k
 
 **Description:** The account creation page where new users can register by entering their username, password, and email.
 
+<img width="1512" alt="Screenshot 2024-10-09 at 19 48 56" src="https://github.com/user-attachments/assets/5e243420-8de8-496a-9971-242562a86413">
+
 ### Video Upload Interface
 
 **Description:** The video upload page where users can upload new videos, add titles, descriptions, and thumbnails.
@@ -28,6 +30,7 @@ This page showcases various screenshots of the Streambox project, highlighting k
 
 **Description:** The video playback interface with controls for play/pause, volume, and fullscreen.
 
+<img width="1512" alt="Screenshot 2024-10-09 at 19 56 41" src="https://github.com/user-attachments/assets/5c18b362-2b9c-411d-ba11-8fb3ec20d64b">
 
 ## Android Application Screenshots
 
