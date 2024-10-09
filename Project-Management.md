@@ -23,3 +23,7 @@ Our team adopted Agile methodologies to ensure a flexible and collaborative deve
 * **Code Reviews:** Regular reviews to maintain code quality and consistency.
 * **Testing:** Implemented unit and integration tests to ensure reliability.
 * **Continuous Integration/Continuous Deployment (CI/CD):** Automated processes for building, testing, and deploying code.
+
+---
+[< Previous](Development-Team) | [Home](Home) | [Next >](FAQ)
+---
