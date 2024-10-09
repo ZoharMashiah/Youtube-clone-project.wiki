@@ -1,12 +1,12 @@
 * **Zohar Mashiah**
 
-Linkedin-https://www.linkedin.com/in/zoharmashiah/
+Linkedin-[Zohar Mashiah](https://www.linkedin.com/in/zoharmashiah/)
 
 Email- mashiahzohar4@gmail.com
 
 * **Yuval Fadlon**
 
-Linkedin-https://www.linkedin.com/in/yuval-fadlon-4431621b2/
+Linkedin-[Yuval Fadlon](https://www.linkedin.com/in/yuval-fadlon-4431621b2/)
 
 Email- yuvalfadlon56@gmail.com
 
