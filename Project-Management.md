@@ -11,7 +11,7 @@ Our team adopted Agile methodologies to ensure a flexible and collaborative deve
 * **Git:** Version control system for code collaboration.
 * **GitHub:** Hosting our repositories and facilitating code reviews.
 * **Android Studio:** For developing and testing the Android application.
-*** Visual Studio Code:** For web development.
+* **Visual Studio Code:** For web development.
 
 
 ***
