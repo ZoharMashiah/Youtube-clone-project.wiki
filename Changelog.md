@@ -13,3 +13,7 @@
     - Video sharing options.
 
     - Dark mode toggle.
+
+---
+[< Previous](FAQ) | [Home](Home) 
+---
