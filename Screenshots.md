@@ -38,6 +38,9 @@ This page showcases various screenshots of the Streambox project, highlighting k
 
 **Description: **The Streambox Android app home screen, showing recommended videos and navigation tabs.
 
+<img width="20%" alt="Screenshot 2024-10-09 at 21 37 52" src="https://github.com/user-attachments/assets/39df173d-464a-47c5-912c-8db8700712de">
+
+
 ### Login Screen
 
 **Description:** The login screen on the Android app where users can enter their credentials.
