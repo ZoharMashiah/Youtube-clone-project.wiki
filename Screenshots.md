@@ -61,3 +61,7 @@ This page showcases various screenshots of the Streambox project, highlighting k
 **Description:** The video playback screen on the Android app with playback controls and options.
  
 <img src="https://github.com/user-attachments/assets/1b45c9af-c3ca-4147-8617-92df53ba9258" alt="video_options_android" width="20%">
+
+---
+[< Previous](What-is-StreamBox) | [Home](Home) | [Next >](User-Guide)
+---
