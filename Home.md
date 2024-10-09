@@ -7,8 +7,8 @@ _Your comprehensive guide to Streambox—a versatile video-sharing platform._
 
 1. [What is Streambox](https://github.com/ZoharMashiah/Youtube-clone-project/wiki/What-is-Streambox)
 1. [Build & Run](https://github.com/ZoharMashiah/Youtube-clone-project/wiki/Build-&-Run)
-1. [User Guide](https://github.com/ZoharMashiah/Youtube-clone-project/wiki/Home/User-Guide)
-1. [Technical Documentation](https://github.com/ZoharMashiah/Youtube-clone-project/wiki/Home/Technical-Documentation)
+1. [User Guide](https://github.com/ZoharMashiah/Youtube-clone-project/wiki/User-Guide)
+1. [Technical Documentation](https://github.com/ZoharMashiah/Youtube-clone-project/wiki/Technical-Documentation)
 1. [Development Team](https://github.com/ZoharMashiah/Youtube-clone-project/wiki/Development-Team)
 1. [Project Management](https://github.com/ZoharMashiah/Youtube-clone-project/wiki/Project-Management)
 1. [FAQ](https://github.com/ZoharMashiah/Youtube-clone-project/wiki/FAQ)
