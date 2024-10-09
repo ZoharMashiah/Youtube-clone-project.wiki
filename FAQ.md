@@ -23,25 +23,3 @@
 
 ### Q5: What video formats are supported for uploading?
 **A:** Streambox supports common video formats such as MP4, AVI, and MOV. If you encounter issues uploading a video, ensure it's in a supported format.
-
-***
-
-### Changelog
-
-***
-
-* Version 1.0.0
-* Initial release of Streambox.
-    - Features include:
-
-    - Video uploading and playback.
-
-    - User account creation and authentication.
-
-    - Commenting on videos.
-
-    - Like and dislike functionality.
-
-    - Video sharing options.
-
-    - Dark mode toggle.
