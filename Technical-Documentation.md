@@ -92,3 +92,7 @@
 
 ### API Documentation
 _(If APIs are exposed, list each endpoint, its purpose, request parameters, and response format. Since detailed API documentation wasn't provided, please supply this information if you would like it included.)_
+
+---
+[< Previous](User-Guide) | [Home](Home) | [Next >](Development-Team)
+---
