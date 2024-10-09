@@ -42,22 +42,22 @@ This page showcases various screenshots of the Streambox project, highlighting k
 
 **Description:** The login screen on the Android app where users can enter their credentials.
 
-![login_android](https://github.com/user-attachments/assets/acf68805-c75f-4c64-b184-6c0627f7b068)
+<img src="https://github.com/user-attachments/assets/acf68805-c75f-4c64-b184-6c0627f7b068" alt="login_android" width="20%">
 
 ### Signup (Account Creation) Screen
 
 **Description:** The account creation page where new users can register by entering their username, password, and email.
 
-![account_creation_android](https://github.com/user-attachments/assets/f11cc775-5d18-4f24-b845-b378f6ca4043)
+<img src="https://github.com/user-attachments/assets/f11cc775-5d18-4f24-b845-b378f6ca4043" alt="account_creation_android" width="20%">
 
 ### Video Upload Interface
 
 **Description:** The interface for uploading videos on the Android app, allowing users to select files and enter details.
 
-![upload_android](https://github.com/user-attachments/assets/2993365c-b10a-43a5-b3c2-5cf719228d76)
+<img src="https://github.com/user-attachments/assets/2993365c-b10a-43a5-b3c2-5cf719228d76" alt="upload_android" width="20%">
 
 ### Video Playback
 
 **Description:** The video playback screen on the Android app with playback controls and options.
  
-![video_options_android](https://github.com/user-attachments/assets/1b45c9af-c3ca-4147-8617-92df53ba9258)
+<img src="https://github.com/user-attachments/assets/1b45c9af-c3ca-4147-8617-92df53ba9258" alt="video_options_android" width="20%">
