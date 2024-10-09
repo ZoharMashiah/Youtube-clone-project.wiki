@@ -15,3 +15,7 @@ Streambox is a comprehensive video-sharing platform that brings the core functio
 ### Why Streambox?
 
 Streambox aims to provide an accessible and feature-rich platform for both content creators and viewers. By focusing on ease of use and comprehensive functionalities, Streambox stands out as an alternative to other video-sharing services, offering a seamless experience across multiple devices.
+
+---
+[< Previous](Home) | [Home](Home) | [Next >](User-Guide)
+---
