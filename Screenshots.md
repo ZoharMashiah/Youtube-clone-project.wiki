@@ -14,6 +14,10 @@ This page showcases various screenshots of the Streambox project, highlighting k
 
 ![login_web](https://github.com/user-attachments/assets/c49071d8-14ce-42c8-b1d1-77d1d341f76a)
 
+### Signup (Account Creation) Page
+
+**Description:** The account creation page where new users can register by entering their username, password, and email.
+
 ### Video Upload Interface
 
 **Description:** The video upload page where users can upload new videos, add titles, descriptions, and thumbnails.
