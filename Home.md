@@ -24,5 +24,5 @@ Streambox is a video-sharing platform designed to emulate the core functionaliti
 Whether you're a content creator looking to share your videos or a viewer seeking new and engaging content, Streambox provides an intuitive and user-friendly experience across devices.
 
 ---
-[Next >](What-is-Streambox)
+[Next >](Screenshots)
 ---
