@@ -1,1 +1,2 @@
-Welcome to the Youtube-clone-project wiki!
+### Welcome to Streambox Wiki
+_Your comprehensive guide to Streambox—a versatile video-sharing platform._
