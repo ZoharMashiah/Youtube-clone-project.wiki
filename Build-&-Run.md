@@ -120,3 +120,7 @@ Open your web browser and navigate to `http://localhost:3000` to access the Stre
 * Ensure MongoDB is running and properly configured.
 * Adjust firewall settings if necessary to allow network connections.
 * For any issues during installation, refer to the [FAQ](https://github.com/ZoharMashiah/Youtube-clone-project/wiki/Build-%26-Run/FAQ) or contact the development team.
+
+---
+[< Previous](Screenshots) | [Home](Home) | [Next >](User-Guide)
+---
