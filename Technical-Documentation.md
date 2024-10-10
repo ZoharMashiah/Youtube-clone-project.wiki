@@ -4,7 +4,7 @@
 
 ### System Architecture Diagram
 
-(Include a visual diagram here illustrating the system architecture, showing how the web client, Android app, web server, TCP server, and database interact.)
+![ארכיטקטורה](https://github.com/user-attachments/assets/5283e8ef-0057-42f2-a5c8-af9f2e0dcbe6)
 
 ***
 
@@ -18,7 +18,7 @@
 
     - Handles HTTP requests from clients.
     - Manages user authentication, video uploads, and data retrieval.
-    - Built using Express.js.
+    - Built using Express.js in Node.js.
 
 * **TCP Server:**
 
@@ -53,7 +53,6 @@
 
 * **Node.js:** Server-side JavaScript runtime.
 * **Express.js:** Web framework for building APIs.
-* **Multer:** Middleware for handling multipart/form-data (file uploads).
 * **C++:** For the TCP server, handling low-level operations and multithreading.
 
 ***
@@ -90,8 +89,117 @@
 
 ***
 
-### API Documentation
-_(If APIs are exposed, list each endpoint, its purpose, request parameters, and response format. Since detailed API documentation wasn't provided, please supply this information if you would like it included.)_
+## API Documentation
+
+### Comments API
+
+**Endpoint:** `/comments`
+**Methods:**
+* `GET /:` Retrieve all comments.
+
+* `GET /:commentId:` Retrieve a specific comment by its ID.
+
+* `POST /:` Post a new comment.
+
+* `POST /:`commentId: Post a reply to a specific comment.
+
+* `PATCH /:`commentId: Update a specific comment.
+
+* `DELETE /:` Delete all comments.
+
+* `DELETE /:`commentId: Delete a specific comment.
+
+**Purpose:** Manages comments and replies within the system.
+
+**Request Parameters:**
+
+**commentId:** The ID of the comment to interact with.
+
+**Response Format:** JSON object containing comment details​(commentRoutes).
+
+### Feed API
+
+**Endpoint:** `/api/videos`
+
+**Methods:**
+
+* `GET /:` Retrieve the video feed for the user.
+
+* `POST /filter:` Filter videos based on provided criteria.
+
+**Purpose:** Provides a feed of videos for users and allows filtering by specific parameters.
+
+### Request Parameters:
+
+Video filtering criteria.
+
+**Response Format:** JSON object containing a list of videos​(feedRoutes).
+
+### Token API
+
+**Endpoint:** `/token`
+
+### Methods:
+
+* `POST /:` Login a user and return a token.
+
+* `GET /:` Verify the validity of a token.
+
+**Purpose:** Manages user login and token validation for authentication purposes.
+
+**Request Parameters:**
+
+**token:** The token for authentication.
+
+**Response Format:** JSON object with token or verification status​(tokenRoutes).
+
+### User API
+
+**Endpoint:** `/users`
+
+**Methods:**
+
+* `GET /:id:` Retrieve a specific user by ID.
+
+* `POST /:` Create a new user.
+
+* `PATCH /:id:` Update user details.
+
+* `DELETE /:id:` Delete a user.
+
+**Purpose:** Handles user creation, retrieval, update, and deletion.
+
+**Request Parameters:**
+
+**id:** The ID of the user.
+
+**Response Format:** JSON object with user details​(userRoutes).
+
+### Video API
+
+**Endpoint:** `/videos`
+
+**Methods:**
+
+* `GET /:` Retrieve the list of videos uploaded by a user.
+
+* `POST /:` Upload a new video.
+
+* `GET /:pid:` Retrieve details of a specific video.
+
+* `PATCH /:pid:` Update a specific video.
+
+* `DELETE /:pid:` Delete a specific video.
+
+* `POST /:pid/action:` Like or dislike a video.
+
+**Purpose:** Manages video uploads, retrieval, and interactions (like/dislike).
+
+**Request Parameters:**
+
+**pid:** The ID of the video.
+
+**Response Format:** JSON object with video details​(videoRoutes).
 
 ---
 [< Previous](User-Guide) | [Home](Home) | [Next >](Development-Team)
