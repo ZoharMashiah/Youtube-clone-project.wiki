@@ -32,6 +32,19 @@ This page showcases various screenshots of the Streambox project, highlighting k
 
 <img width="1512" alt="Screenshot 2024-10-09 at 19 56 41" src="https://github.com/user-attachments/assets/5c18b362-2b9c-411d-ba11-8fb3ec20d64b">
 
+### Profile Page
+
+**Description:** The user's profile page displaying their avatar and uploaded videos.
+
+### Dark Mode
+
+**Description:** The web interface with Dark Mode enabled for a darker theme.
+
+
+
+
+***
+
 ## Android Application Screenshots
 
 ### Home Screen
@@ -64,6 +77,14 @@ This page showcases various screenshots of the Streambox project, highlighting k
 **Description:** The video playback screen on the Android app with playback controls and options.
  
 <img src="https://github.com/user-attachments/assets/1b45c9af-c3ca-4147-8617-92df53ba9258" alt="video_options_android" width="20%">
+
+### Profile Page
+
+**Description:** The user's profile page showing uploaded videos, playlists, and account settings.
+
+### Dark Mode Feature
+
+**Description:** Streambox interface with Dark Mode enabled for a comfortable viewing experience in low-light environments.
 
 ---
 [< Previous](What-is-StreamBox) | [Home](Home) | [Next >](Build-&-Run)
