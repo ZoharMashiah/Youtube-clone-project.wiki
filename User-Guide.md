@@ -6,17 +6,17 @@
 
 The Streambox Home page is your gateway to discovering new video content tailored to your interests.
 
-* Navigation:<br/>
-    - Logo Navigation: Click on the Streambox logo at the top of any page to return to the Home page.<br/>
-    - Search Bar: Use the search bar to find videos by title, creator, or keywords.<br/>
-    - Dark Mode: Toggle Dark Mode by clicking the "Dark Mode" button at the top of the page for a more comfortable viewing experience in low-light environments.<br/>
+* **Navigation:**<br/>
+    - **Logo Navigation:** Click on the Streambox logo at the top of any page to return to the Home page.<br/>
+    - **Search Bar:** Use the search bar to find videos by title or keywords.<br/>
+    - **Dark Mode:** Toggle Dark Mode by clicking the "Dark Mode" button at the top of the page for a more comfortable viewing experience in low-light environments.<br/>
 
 
 **Android App Version**
 
-* Navigation:
-    - Bottom Navigation Bar: Use the icons at the bottom of the screen to navigate between Home, Search, Upload, Notifications, and Profile.
-    - Dark Mode: Access Dark Mode settings from the profile page or app settings.
+* **Navigation:**
+    - **Bottom Navigation Bar:** Use the icons at the bottom of the screen to navigate between Home, Search, Upload, Notifications, and Profile.
+    - **Dark Mode:** Access Dark Mode settings from the profile page or app settings.
 
 ***
 
@@ -32,23 +32,21 @@ The Streambox Home page is your gateway to discovering new video content tailore
 1. **Complete the Registration Form:**
     - **Username:** Enter your desired username.
     - **Password:** Create a secure password and confirm it.
-    - **Email (if required):** Provide a valid email address.
 1. **Finalize Registration:**
     - Click "Create Account" to complete the process.
     - You will be redirected to the Sign In page to log in with your new credentials.
 
 
 **Android App Version**
-1. Open the App:
+1. **Open the App:**
     - Launch the Streambox app on your Android device.
-1. Navigate to Registration:
+1. **Navigate to Registration:**
     - Tap the "Profile" icon at the bottom navigation bar.
     - On the Sign In page, tap the "Register" button.
-1. Complete the Registration Form:
+1. **Complete the Registration Form:**
     - **Username:** Enter your desired username.
     - **Password:** Create and confirm your password.
-    - **Email (if required):** Provide a valid email address.
-1. Finalize Registration:
+1. **Finalize Registration:**
     - Tap "Create Account" to finish registering.
     - You will be automatically signed in and redirected to your profile page.
 
@@ -79,14 +77,6 @@ The Streambox Home page is your gateway to discovering new video content tailore
 1. **Sign In:**
     - Tap "Sign In" to access your account.
     - Successful login will take you to your profile page.
-
-***
-
-
-**Profile Customization**
-
-_Note: If profile customization features are available, include instructions here. For example, updating profile pictures, changing passwords, or editing personal information._
-
 
 ***
 
@@ -198,15 +188,6 @@ _Note: Deleted videos cannot be recovered._
 * **Web Version & Android App:**
     - Click or tap the "Like" or "Dislike" buttons below the video to express your feedback.
 
-
-***
-
-**Sharing**
-
-* Web Version:
-    - Click the "Share" button to copy the video link or share directly to social media platforms.
-* Android App Version:
-    - Tap the "Share" icon to share the video via messaging apps, social media, or other platforms.
 
 ---
 [< Previous](Build-&-Run) | [Home](Home) | [Next >](Technical-Documentation)
