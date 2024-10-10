@@ -16,7 +16,7 @@ This page showcases various screenshots of the Streambox project, highlighting k
 
 ### Signup (Account Creation) Page
 
-**Description:** The account creation page where new users can register by entering their username, password, and email.
+**Description:** The account creation page where new users can register by entering their username, password, etc.
 
 <img width="1512" alt="Screenshot 2024-10-09 at 19 48 56" src="https://github.com/user-attachments/assets/5e243420-8de8-496a-9971-242562a86413">
 
@@ -53,7 +53,7 @@ This page showcases various screenshots of the Streambox project, highlighting k
 
 ### Home Screen
 
-**Description: **The Streambox Android app home screen, showing recommended videos and navigation tabs.
+**Description:** The Streambox Android app home screen, showing recommended videos and navigation tabs.
 
 <img width="20%" alt="Screenshot 2024-10-09 at 21 37 52" src="https://github.com/user-attachments/assets/39df173d-464a-47c5-912c-8db8700712de">
 
@@ -66,7 +66,7 @@ This page showcases various screenshots of the Streambox project, highlighting k
 
 ### Signup (Account Creation) Screen
 
-**Description:** The account creation page where new users can register by entering their username, password, and email.
+**Description:** The account creation page where new users can register by entering their username, password, etc.
 
 <img src="https://github.com/user-attachments/assets/f11cc775-5d18-4f24-b845-b378f6ca4043" alt="account_creation_android" width="20%">
 
