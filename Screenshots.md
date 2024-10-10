@@ -36,11 +36,15 @@ This page showcases various screenshots of the Streambox project, highlighting k
 
 **Description:** The user's profile page displaying their avatar and uploaded videos.
 
+
+![Screenshot 2024-10-10 at 11 43 52](https://github.com/user-attachments/assets/7e9d3b6e-7c45-4044-9865-0cc0704949b9)
+
+
 ### Dark Mode
 
 **Description:** The web interface with Dark Mode enabled for a darker theme.
 
-
+![Screenshot 2024-10-10 at 11 34 37](https://github.com/user-attachments/assets/69beb1d4-aa33-41f4-94fe-12c2a53de626)
 
 
 ***
@@ -82,9 +86,13 @@ This page showcases various screenshots of the Streambox project, highlighting k
 
 **Description:** The user's profile page showing uploaded videos, playlists, and account settings.
 
+<img src="https://github.com/user-attachments/assets/099fef99-6c15-4d0e-ad2c-e836004b3e1d" alt="Screenshot 2024-10-10 at 11 33 00" width="20%">
+
 ### Dark Mode Feature
 
 **Description:** Streambox interface with Dark Mode enabled for a comfortable viewing experience in low-light environments.
+
+<img src="https://github.com/user-attachments/assets/a9e6f81b-2126-46f3-a4ad-8b50ddd8941c" alt="Screenshot 2024-10-10 at 11 31 16" width="20%">
 
 ---
 [< Previous](What-is-StreamBox) | [Home](Home) | [Next >](Build-&-Run)
