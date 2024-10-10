@@ -7,7 +7,6 @@ Streambox is a comprehensive video-sharing platform that brings the core functio
 * **Video Uploading:** Upload your own videos with titles, descriptions, and thumbnails.
 * **Account Management:** Create and manage user profiles, including uploads and interactions.
 * **Comments Section:** Engage with other users by commenting on videos.
-* **Video Sharing:** Easily share videos with friends and other users.
 * **Related Videos:** Discover new content based on your viewing history.
 * **Dark Mode:** Toggle between light and dark themes to suit your preference.
 * **Cross-Platform Availability:** Access Streambox via web browser or Android app.
