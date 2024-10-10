@@ -22,7 +22,7 @@
 ***
 
 ### Q5: What video formats are supported for uploading?
-**A:** Streambox supports common video formats such as MP4, AVI, and MOV. If you encounter issues uploading a video, ensure it's in a supported format.
+**A:** Streambox supports common video formats such as MP4 and MOV. If you encounter issues uploading a video, ensure it's in a supported format.
 
 ---
 [< Previous](Project-Management) | [Home](Home) | [Next >](Changelog)
