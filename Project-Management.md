@@ -21,8 +21,6 @@ Our team adopted Agile methodologies to ensure a flexible and collaborative deve
 * **Sprint Planning:** Defined user stories and tasks at the beginning of each sprint.
 * **Daily Stand-ups:** Brief meetings to discuss progress and address blockers.
 * **Code Reviews:** Regular reviews to maintain code quality and consistency.
-* **Testing:** Implemented unit and integration tests to ensure reliability.
-* **Continuous Integration/Continuous Deployment (CI/CD):** Automated processes for building, testing, and deploying code.
 
 ---
 [< Previous](Development-Team) | [Home](Home) | [Next >](FAQ)
