@@ -34,7 +34,7 @@ git clone https://github.com/ZoharMashiah/Youtube-clone-project.git
 **2. Navigate to the Server Directory**
 
 ```
-cd streambox/server
+cd Youtube-clone-project/server
 ```
 
 
