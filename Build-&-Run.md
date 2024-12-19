@@ -28,7 +28,7 @@ Before installing and running Streambox, ensure you have the following installed
 **1. Clone the Repository**
 
 ```
-git clone https://github.com/yourusername/streambox.git
+git clone https://github.com/ZoharMashiah/Youtube-clone-project.git
 ```
 
 **2. Navigate to the Server Directory**
